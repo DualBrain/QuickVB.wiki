@@ -1,3 +1,7 @@
+> !!!THIS PAGE IS A WORK-IN-PROGRESS!!!
+> 
+> At this point, it's more of a set of notes that will eventually be restructured into something more presentable as the QuickBasic.Compatibility library progresses toward completion.
+
 Converting from QBasic / QB4.5 to VB.NET is not too complicated; however, there are definitely some differences and changes will be necessary.  This page will attempt to document notes related to converting code from QB to VB.NET.
 
 These conversion notes assume that the QuickBasic.Compatibility library is being used.
