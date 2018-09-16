@@ -10,7 +10,7 @@ These conversion notes assume that the QuickBasic.Compatibility library is being
 
 ## General
 
-* All subroutine calls need to have parameters specified between parens.
+* All subroutine calls need to have parameters specified between parenthesis.
 
 ## Keywords that "Don't Exist"
 
@@ -22,24 +22,20 @@ The following keywords are completely unavailable:
 * CALL ABSOLUTE
 * CALL INT86OLD, CALL INT86XOLD
 * CALL INTERRUPT, CALL INTERUPTX
-* CHAIN
-* COMMON
+* [CHAIN](ConvertChain)
+* [COMMON](ConvertChain)
 * DATE$ (Statement)
-* DECLARE
-* DEF FN
-  Usually pretty easy to translate by replacing with an actual function; I usually name the function the same as DEF defined.
+* [DECLARE](ConvertDeclare)
+* [DEF FN](ConvertDefFn)
 * DEF SEG
 * DEFtype
-* GOSUB...RETURN
-  This is a limitation of VB.NET; GOSUB just doesn't exist.
-* IMP
+* [GOSUB...RETURN](ConvertGosub)
+* [IMP](ConvertImp)
 * IOCTL
 * IOCTL$
-* KEY
-* KEY(n) ON/OFF/STOP
-* LET
-* ON...GOSUB
-* ON...GOTO
+* [LET](ConvertLet)
+* [ON...GOSUB](ConvertGosub)
+* [ON...GOTO](ConvertOnGoto)
 * OPTION BASE
 * SHARED
 * TIME$ (Statement)
@@ -58,5 +54,5 @@ The following keywords require format changes in order to get working:
 
 * LINE INPUT
 * MID$ (Statement)
-* [TYPE...END TYPE](TypeEndType)
+* [TYPE...END TYPE](ConvertTypeEndType)
 
