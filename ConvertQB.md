@@ -1,4 +1,4 @@
-#Converting QB to VB.NET
+# Converting QB to VB.NET
 
 > !!!THIS PAGE IS A WORK-IN-PROGRESS!!!
 > 
@@ -8,11 +8,11 @@ Converting from QBasic / QB4.5 to VB.NET is not too complicated; however, there 
 
 These conversion notes assume that the QuickBasic.Compatibility library is being used.
 
-##General
+## General
 
 * All subroutine calls need to have parameters specified between parens.
 
-##Keywords that "Don't Exist"
+## Keywords that "Don't Exist"
 
 The following keywords are completely unavailable:
 
@@ -45,14 +45,14 @@ The following keywords are completely unavailable:
 * TIME$ (Statement)
 * WIDTH LPRINT
 
-##Keywords that "Don't Work"
+## Keywords that "Don't Work"
 
 The following keywords are "available"; however, they will not function due to (most likely) environment restrictions (ie. Microsoft Windows).  As such they are included in the library allowing the code to compile, but will (most likely) generate an exception when an attempt to execute.
 
 * PEEK
 * POKE
 
-##Keywords that "Require Reformatting"
+## Keywords that "Require Reformatting"
 
 The following keywords require format changes in order to get working:
 
